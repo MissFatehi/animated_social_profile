@@ -1,80 +1,169 @@
 @import url(https://fonts.googleapis.com/css?family=Open+Sans:600,300);
-*{
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-html{
-font-size: 10px;
+html {
+  font-size: 10px;
 }
 
-body{
-width: 100vw;
-height: 100vh;
-display: flex;
-justify-content: center;
-align-items: center;
+body {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: "Open Sans", Helvetica, sans-serif;
 }
 
-main{
-    width: 40rem;
-    height: 40rem;
-    background-image: linear-gradient(to left bottom , rgb(187, 122, 3) , rgb(231, 202, 36));
-    padding: 5rem 4rem;
+main {
+  width: 40rem;
+  height: 40rem;
+  background-image: linear-gradient(
+    to left bottom,
+    rgb(187, 122, 3),
+    rgb(231, 202, 36)
+  );
+  padding: 5rem 4rem;
 }
 
-.main-box{
-    width: 100%;
-    height: 100%;
-display: flex;
-flex-direction: row;
+.main-box {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: row;
 }
 
-.left-box{
-    width: 20rem;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-evenly;
-    align-items: center;
-    color: #786450;
-    background-color: aliceblue;
+.left-box {
+  width: 20rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  align-items: center;
+  color: #786450;
+  background-color: aliceblue;
 }
 
-/* .img-border{
-    width: ;
-} */
-
-.btn-box{
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-}
-button{
-    width: 14rem;
-    height: 3rem;
-    border-radius: 2.5rem;
-    border: 0.1rem solid #786450;
-    color: #786450;
-    background-color: aliceblue;
-    font-weight: bold;
-}
-.right-box{
-width: 12rem;
-display: flex;
-flex-direction: column;
-justify-content: space-between;
-align-items: center;
-background-color: aliceblue;
+.img-border {
+  width: 10rem;
+  height: 10rem;
+  position: relative;
 }
 
-.counter{
-    width: 100%;
-    height: 33%;
-  background-color:  #F5E8DF;
+.image-box {
+  width: 7rem;
+  height: 7rem;
+  overflow: hidden;
+  border-radius: 100%;
+  position: absolute;
+  top: 1.5rem;
+  left: 1.5rem;
+}
+.girl-img {
+  width: 100%;
+  height: 100%;
+}
+
+.circle-1 {
+  width: 8rem;
+  height: 8rem;
+  border-width: 0.1rem;
+  border-style: solid;
+  border-color: #786450;
+  border-radius: 100%;
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  border-left: 0.1rem solid #ffffff;
+  transition: all 1.5s ease-in-out;
+}
+
+.circle-2 {
+  width: 9rem;
+  height: 9rem;
+  border: 0.1rem solid #786450;
+  border-radius: 100%;
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  border-right: 0.1rem solid #ffffff;
+  transition: all 1.5s ease-in-out;
+}
+
+.img-border:hover .circle-1 {
+  transform: rotate(360deg);
+}
+
+.img-border:hover .circle-2 {
+  transform: rotate(-360deg);
+}
+.text-box {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.name {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+.job {
+  font-size: 1.1rem;
+}
+
+.btn-box {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+button {
+  width: 14rem;
+  height: 3rem;
+  border-radius: 2.5rem;
+  border: 0.1rem solid #786450;
+  color: #786450;
+  background-color: aliceblue;
+  font-weight: bold;
+  font: 1.2rem;
+  transition: all 0.5 ease-in;
+}
+
+button:hover{
+ background-color: #786450;
+  color: #fff;
+}
+
+.right-box {
+  width: 12rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  background-color: aliceblue;
+}
+
+.counter {
+  width: 100%;
+  height: 33%;
+  background-color: #f5e8df;
   color: #786450;
   display: flex;
   flex-direction: column;
   justify-content: center;
-  align-items: center;  
+  align-items: center;
+  transition: all 0.3s ease-in;
+}
+.counter :first-child {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.counter :last-child {
+  font-size: 1.1rem;
+}
+
+.counter:hover{
+    background-color: #edd8c9;
 }
